@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Notes">
+<link rel="manifest" href="manifest.json">
+<title>My Notes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="sidebar">
+  <div class="side-head"><h2>Notes</h2><button id="newNote">＋</button></div>
+  <input id="search" placeholder="Search...">
+  <ul id="noteList"></ul>
+</aside>
+<main>
+  <header id="toolbar">
+    <input id="title" placeholder="Title">
+    <button data-tool="pen" class="tool active">✏️</button>
+    <button data-tool="highlighter" class="tool">🖍️</button>
+    <button data-tool="eraser" class="tool">🧽</button>
+    <input type="color" id="color" value="#000000">
+    <input type="range" id="size" min="1" max="30" value="3">
+    <button id="undo">↩️</button>
+    <button id="redo">↪️</button>
+    <button id="clear">🗑️ Clear</button>
+    <button id="export">⬇️ PNG</button>
+    <button id="delete">❌ Note</button>
+  </header>
+  <canvas id="canvas"></canvas>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
